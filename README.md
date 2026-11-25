@@ -31,5 +31,5 @@ As for the first deadlines, around Sunday evening/Monday afternoon we got a Goog
 
 ---
 
-<b>[Prev. Entry](https://github.com/zettaMarge/CART-470/tree/W9-entry) --- [Back to main](https://github.com/zettaMarge/CART-470) ---</b> Next Entry
+<b>[Prev. Entry](https://github.com/zettaMarge/CART-470/tree/W9-entry) --- [Back to main](https://github.com/zettaMarge/CART-470) --- [Next Entry](https://github.com/zettaMarge/CART-470/tree/W11-entry)</b>
 
